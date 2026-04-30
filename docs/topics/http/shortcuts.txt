@@ -349,6 +349,13 @@ will be raised if more than one object is found.
     a given model manager cast to a list, raising :class:`~django.http.Http404`
     if the resulting list is empty.
 
+``make_toast()``
+================
+.. function:: make_toast()
+.. versionadded:: 6.1
+
+Returns ``'toast'``
+
 Arguments
 ---------
 
